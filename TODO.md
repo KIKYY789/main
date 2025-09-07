@@ -1,0 +1,7 @@
+- [x] Install npm dependencies
+- [x] Generate application key
+- [x] Create SQLite database file
+- [x] Run database migrations
+- [x] Seed database
+- [x] Build frontend assets
+- [x] Start development server

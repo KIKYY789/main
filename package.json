@@ -1,0 +1,26 @@
+{
+  "name": "polda-pengaduan",
+  "version": "1.0.0",
+  "description": "A Laravel application for public complaints.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npm run development",
+    "development": "mix",
+    "watch": "mix watch",
+    "watch-poll": "mix watch -- --watch-options-poll=1000",
+    "hot": "mix watch --hot",
+    "prod": "npm run production",
+    "production": "mix --production"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.12",
+    "axios": "^1.11.0",
+    "bootstrap": "^5.0.0",
+    "jquery": "^3.5.1",
+    "laravel-mix": "^6.0.0",
+    "tailwindcss": "^4.1.12"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.0"
+  }
+}
